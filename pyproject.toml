@@ -1,0 +1,12 @@
+[project]
+name = "miniredis"
+version = "0.1.0"
+description = "A Redis-compatible in-memory database server in pure Python"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+miniredis = "miniredis.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
